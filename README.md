@@ -89,3 +89,25 @@ I selected Groq because it provided faster responses and good answer quality in 
 ## Learning Journey
 
 This repository will be updated daily with learning notes, practical implementations and experiments throughout the 14-day AI Agents challenge.
+## Daily Progress
+
+| Day | Date | Topics Covered | Status |
+|---|---|---|---|
+| Day 1 | 21/12/2026 | Introduction to AI Agents, AI vs ML vs DL vs GenAI, LLMs and Hallucinations | Completed |
+| Day 2 | 22/12/2026 | First LLM API Call using LangChain and Groq | Completed |
+| Day 3 | 23/12/2026 | Open and Closed Models, Groq, Ollama and Model Comparison | Completed |
+| Day 4 | 24/12/2026 | Prompt Templates, LCEL, Output Parsers, Chains and Workflows | Completed |
+
+### Day 4 – Key Learnings
+- Created reusable prompt templates using variables.
+- Built an explanation chain using LCEL.
+- Used `StrOutputParser()` to get plain-text responses.
+- Created a two-step study workflow.
+- Used `.batch()` to process multiple topics.
+
+### Technologies Used
+- Python
+- LangChain
+- Groq API
+- Ollama
+- Python-dotenv
