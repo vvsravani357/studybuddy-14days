@@ -111,3 +111,12 @@ This repository will be updated daily with learning notes, practical implementat
 - Groq API
 - Ollama
 - Python-dotenv
+
+## Day 5 – Structured Output with Pydantic
+
+- Created Pydantic schemas for flashcards and quizzes.
+- Generated structured flashcards using `with_structured_output()`.
+- Built a multiple-choice quiz generator.
+- Added validation for quiz options and correct answer indices.
+- Implemented an interactive terminal quiz with score calculation.
+- Test result: 3/3.
