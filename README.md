@@ -120,3 +120,10 @@ This repository will be updated daily with learning notes, practical implementat
 - Added validation for quiz options and correct answer indices.
 - Implemented an interactive terminal quiz with score calculation.
 - Test result: 3/3.
+## Day 6 – A Chatbot That Remembers
+
+- Built a terminal chatbot with conversation history.
+- Tested memory before and after trimming.
+- Created a reusable chat module.
+- Added a friendly StudyBuddy persona.
+- Implemented history trimming to control conversation length.
